@@ -10,7 +10,7 @@
   "name": "Zhi Hang Yang",
   "education": {
     "college": "UNC Chapel Hill",
-    "year": "Junior"
+    "year": "Senior"
   },
   "hobbies": [
     "Traveling",
