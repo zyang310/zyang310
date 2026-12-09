@@ -50,6 +50,14 @@
 <br clear="both" />
 
 ---
+
+### Contribution Village
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="village-dark.svg" />
+  <img alt="Contribution Village" src="village.svg" />
+</picture>
+
+---
 <div align="">
 
 <img src="https://github-readme-stats.vercel.app/api?username=zyang310&show_icons=true&hide_title=true&hide_border=true&theme=date_night&count_private=true" width="50%"/>
